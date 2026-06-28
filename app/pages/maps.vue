@@ -240,7 +240,7 @@ onMounted(async () => {
 <style>
 /* Global: style the Leaflet popup to match palette */
 .leaflet-popup-content-wrapper {
-  border-radius: 10px !important;
+  border-radius: 10px !important; 
   border: 1px solid #c8e6d8 !important;
   box-shadow: 0 4px 16px rgba(43, 87, 72, 0.15) !important;
   padding: 4px 8px !important;
